@@ -17,7 +17,6 @@ def count(ids: list) -> dict:
 
 def top3_ids(ids: dict) -> list:
     sorted_list = dict(sorted(ids.items(), key=lambda item: item[1], reverse=True))
-    print(sorted_list)
     top3 = list(sorted_list.keys())[:3]
     return top3
 
@@ -28,7 +27,6 @@ def main(ids: list):
     ids_count = count(ids)
     top3 = top3_ids(ids_count)
     print(calc(top3))
-
 
 if __name__ == "__main__":
     ids = get_input()

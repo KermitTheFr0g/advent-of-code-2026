@@ -41,6 +41,7 @@ def part_2(trees) -> int:
             if (x - distance_y, y + distance_x) in trees and (x2 - distance_y, y2 + distance_x) in trees:
                 squares_count += 1
 
+    # Using this method we find the same square 4 times so divide by 4 before returning
     return squares_count // 4
 
 def main():
